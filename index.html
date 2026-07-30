@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <title>Тамагочи - Магазин</title>
+</head>
+<body>
+    <!-- ШАПКА -->
+    <header>
+        <div class="header-left">
+            <button class="header-btn" id="shopBtn">🏪 Магазин</button>
+            <button class="header-btn" id="inventoryBtn">🎒 Инвентарь</button>
+        </div>
+        <div class="header-right">
+            <span class="coins-display">🪙 <span id="coinsCount">0</span></span>
+        </div>
+    </header>
+
+    <!-- ОСНОВНОЙ ЭКРАН -->
+    <main>
+        <div class="pet-container">
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">🍖 Голод</span>
+                    <div class="stat-bar">
+                        <div class="stat-fill" id="hungerBar" style="width: 100%;"></div>
+                    </div>
+                    <span class="stat-value" id="hungerValue">100</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">💧 Жажда</span>
+                    <div class="stat-bar">
+                        <div class="stat-fill" id="thirstBar" style="width: 100%;"></div>
+                    </div>
+                    <span class="stat-value" id="thirstValue">100</span>
+                </div>
+            </div>
+            
+            <button id="cat_click">🐱</button>
+            <div id="hint">👆 Нажми на кота, чтобы заработать монеты</div>
+        </div>
+    </main>
+
+    <!-- МАГАЗИН (модальное окно) -->
+    <div class="modal-overlay" id="shopModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeShop">✕</button>
+            <h2>🏪 Магазин</h2>
+            <p class="modal-subtitle">Покупай еду и воду для питомца</p>
+            <div class="shop-grid" id="shopGrid">
+                <!-- Карточки товаров будут создаваться через JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ИНВЕНТАРЬ (модальное окно) -->
+    <div class="modal-overlay" id="inventoryModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeInventory">✕</button>
+            <h2>🎒 Инвентарь</h2>
+            <p class="modal-subtitle">Твои покупки</p>
+            <div class="inventory-grid" id="inventoryGrid">
+                <!-- Карточки инвентаря будут создаваться через JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>
